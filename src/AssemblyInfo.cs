@@ -1,9 +1,10 @@
-using System.Reflection;
+﻿using System.Reflection;
 using System.Runtime.InteropServices;
 
 [assembly: AssemblyTitle("LangSwitchGuard")]
-[assembly: AssemblyDescription("התראה חכמה על הקלדה בשפה לא נכונה (עברית / אנגלית)")]
+[assembly: AssemblyDescription("׳”׳×׳¨׳׳” ׳—׳›׳׳” ׳¢׳ ׳”׳§׳׳“׳” ׳‘׳©׳₪׳” ׳׳ ׳ ׳›׳•׳ ׳” (׳¢׳‘׳¨׳™׳× / ׳׳ ׳’׳׳™׳×)")]
 [assembly: AssemblyProduct("LangSwitchGuard")]
-[assembly: AssemblyVersion("1.4.2.0")]
-[assembly: AssemblyFileVersion("1.4.2.0")]
+[assembly: AssemblyVersion("1.4.3.0")]
+[assembly: AssemblyFileVersion("1.4.3.0")]
 [assembly: DefaultDllImportSearchPaths(DllImportSearchPath.System32)]
+

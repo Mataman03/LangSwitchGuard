@@ -6,7 +6,7 @@ if (-not (Test-Path $csc)) {
 }
 
 $scriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
-$outExe = Join-Path $scriptDir 'LangSwitchGuard.exe'
+$outExe = Join-Path (Split-Path -Parent $scriptDir) 'LangSwitchGuard.exe'
 $wpfDir = 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\WPF'
 $presCore = Join-Path $wpfDir 'PresentationCore.dll'
 $winBase = Join-Path $wpfDir 'WindowsBase.dll'
@@ -50,4 +50,5 @@ if ($LASTEXITCODE -ne 0) {
 }
 
 Write-Host "Built successfully: $outExe"
+
 

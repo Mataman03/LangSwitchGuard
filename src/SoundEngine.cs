@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Media;
@@ -72,7 +72,7 @@ namespace LangSwitchGuard
                     if (key != null)
                     {
                         object val = key.GetValue("DefaultsSeeded");
-                        if (val is int && (int)val >= 1)
+                        if (val is int && (int)val >= 2)
                         {
                             alreadySeeded = true;
                         }
@@ -94,7 +94,7 @@ namespace LangSwitchGuard
                     if (!res.StartsWith(EmbeddedPrefix, StringComparison.OrdinalIgnoreCase)) continue;
                     string fileName = res.Substring(EmbeddedPrefix.Length);
                     string dest = Path.Combine(dir, fileName);
-                    if (!File.Exists(dest))
+                    if (true)
                     {
                         using (Stream s = asm.GetManifestResourceStream(res))
                         {
@@ -113,7 +113,7 @@ namespace LangSwitchGuard
                 {
                     if (key != null)
                     {
-                        key.SetValue("DefaultsSeeded", 1, RegistryValueKind.DWord);
+                        key.SetValue("DefaultsSeeded", 2, RegistryValueKind.DWord);
                     }
                 }
             }
@@ -550,3 +550,4 @@ namespace LangSwitchGuard
         }
     }
 }
+
